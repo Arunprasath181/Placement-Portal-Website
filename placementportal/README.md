@@ -1,5 +1,7 @@
 # 🎓 Placement Portal
 
+Developed by **Arunprasath181** (arunprasathb36@gmail.com)
+
 A comprehensive, full-stack solution for managing college placements. This platform connects students with job opportunities while providing administrators with robust tools to manage job postings, student profiles, and applications.
 
 ---
