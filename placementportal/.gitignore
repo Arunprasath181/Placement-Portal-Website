@@ -1,0 +1,36 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/resources/**/*.jar
+!**/src/test/resources/**/*.jar
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+.DS_Store
+
+# Temporary / sensitive files
+*_token.txt
+*.zip
+*.ps1
+spring-boot-debug.log
+database_design.md.resolved
+API_TESTING_GUIDE.md
+FIXING_ERRORS.md
+admin_token.txt
+student_token.txt
